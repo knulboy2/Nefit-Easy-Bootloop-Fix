@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="870" viewBox="0 0 1000 870" role="img"><title>RN131 top view, rotated to match repair photographs</title><desc>Pins 22 through 14 along the top; 23 through 35 along the left; 13 through 1 along the right. ISP pins 22 DMA-TX, 23 DMA-RX, ground 19, force awake 9 and active-low reset 5.</desc>
+<rect x="0" y="0" width="1000" height="870" rx="22" fill="#f5f8fa" stroke="none" stroke-width="1"/>
+<text x="40" y="47" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#173b4a" font-weight="700" text-anchor="start">RN131C/RM · ISP pinout</text>
+<text x="40" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#687d88" font-weight="500" text-anchor="start">Top view • antenna at bottom • U.FL lower left</text>
+<rect x="348" y="164" width="304" height="644" rx="18" fill="#14634f" stroke="#123f36" stroke-width="3"/>
+<rect x="371" y="187" width="258" height="525" rx="12" fill="#d7e0e3" stroke="#80949e" stroke-width="2"/>
+<text x="500" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#173b4a" font-weight="700" text-anchor="middle">RN131C/RM</text>
+<text x="500" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#687d88" font-weight="600" text-anchor="middle">G2M5477</text>
+<text x="500" y="435" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#687d88" font-weight="400" text-anchor="middle">shield</text>
+<rect x="380" y="732" width="53" height="53" rx="6" fill="#bf9e50" stroke="#efd89d" stroke-width="2"/>
+<circle cx="406.5" cy="758.5" r="13" fill="#6a5742" stroke="#f4e3af" stroke-width="1.5"/>
+<text x="406" y="801" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">U.FL</text>
+<rect x="451" y="739" width="181" height="45" rx="5" fill="#2d4255" stroke="#92a3ae" stroke-width="2"/>
+<text x="541" y="768" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">ANTENNA</text>
+<rect x="363" y="152" width="18" height="24" rx="4" fill="#007b78" stroke="#6d7980" stroke-width="1"/>
+<text x="372" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">22</text>
+<rect x="395" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="404" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">21</text>
+<rect x="427" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="436" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">20</text>
+<rect x="459" y="152" width="18" height="24" rx="4" fill="#687d88" stroke="#6d7980" stroke-width="1"/>
+<text x="468" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">19</text>
+<rect x="491" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="500" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">18</text>
+<rect x="523" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="532" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">17</text>
+<rect x="555" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="564" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">16</text>
+<rect x="587" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="596" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">15</text>
+<rect x="619" y="152" width="18" height="24" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="628" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#173b4a" font-weight="700" text-anchor="middle">14</text>
+<path d="M372 127 V114 H271" fill="none" stroke="#007b78" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="264" y="119" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#007b78" font-weight="700" text-anchor="end">22 · DMA-TX</text>
+<path d="M468 127 V99 H530" fill="none" stroke="#687d88" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="539" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#687d88" font-weight="700" text-anchor="start">19 · GND</text>
+<rect x="338" y="197" width="23" height="20" rx="4" fill="#007b78" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="197" width="23" height="20" rx="4" fill="#175ea7" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">23</text>
+<text x="676" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">13</text>
+<line x1="263" y1="207" x2="303" y2="207" stroke="#007b78" stroke-width="2" stroke-linecap="round" />
+<text x="255" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#007b78" font-weight="700" text-anchor="end">DMA-RX</text>
+<line x1="702" y1="207" x2="737" y2="207" stroke="#175ea7" stroke-width="2" stroke-linecap="round" />
+<text x="746" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#175ea7" font-weight="700" text-anchor="start">USER TX</text>
+<rect x="338" y="237" width="23" height="20" rx="4" fill="#7953a4" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="237" width="23" height="20" rx="4" fill="#175ea7" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">24</text>
+<text x="676" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">12</text>
+<line x1="263" y1="247" x2="303" y2="247" stroke="#7953a4" stroke-width="2" stroke-linecap="round" />
+<text x="255" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#7953a4" font-weight="700" text-anchor="end">GPIO9</text>
+<line x1="702" y1="247" x2="737" y2="247" stroke="#175ea7" stroke-width="2" stroke-linecap="round" />
+<text x="746" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#175ea7" font-weight="700" text-anchor="start">USER RX</text>
+<rect x="338" y="277" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="277" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="293" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">25</text>
+<text x="676" y="293" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">11</text>
+<rect x="338" y="317" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="317" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">26</text>
+<text x="676" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">10</text>
+<rect x="338" y="357" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="357" width="23" height="20" rx="4" fill="#b55a10" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">27</text>
+<text x="676" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">9</text>
+<line x1="702" y1="367" x2="737" y2="367" stroke="#b55a10" stroke-width="2" stroke-linecap="round" />
+<text x="746" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#b55a10" font-weight="700" text-anchor="start">FORCE_AWAKE</text>
+<rect x="338" y="397" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="397" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="413" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">28</text>
+<text x="676" y="413" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">8</text>
+<rect x="338" y="437" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="437" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="453" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">29</text>
+<text x="676" y="453" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">7</text>
+<rect x="338" y="477" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="477" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">30</text>
+<text x="676" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">6</text>
+<rect x="338" y="517" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="517" width="23" height="20" rx="4" fill="#b55a10" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="533" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">31</text>
+<text x="676" y="533" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">5</text>
+<line x1="702" y1="527" x2="737" y2="527" stroke="#b55a10" stroke-width="2" stroke-linecap="round" />
+<text x="746" y="533" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#b55a10" font-weight="700" text-anchor="start">RESET_N</text>
+<rect x="338" y="557" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="557" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="573" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">32</text>
+<text x="676" y="573" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">4</text>
+<rect x="338" y="597" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="597" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="613" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">33</text>
+<text x="676" y="613" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">3</text>
+<rect x="338" y="637" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="637" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="653" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">34</text>
+<text x="676" y="653" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">2</text>
+<rect x="338" y="677" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<rect x="639" y="677" width="23" height="20" rx="4" fill="#c7ab66" stroke="#6d7980" stroke-width="1"/>
+<text x="324" y="693" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="end">35</text>
+<text x="676" y="693" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#173b4a" font-weight="700" text-anchor="start">1</text>
+<text x="40" y="844" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#687d88" font-weight="500" text-anchor="start">Highlighted pins are repair/diagnostic signals. Other pads are shown for counting.</text>
+<text x="960" y="844" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#687d88" font-weight="400" text-anchor="end">Not to scale</text>
+</svg>
